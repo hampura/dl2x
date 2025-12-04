@@ -1,3 +1,5 @@
+$('#info').css('pointer-events', 'none');
+
 function hapus0() {
 	2 === chFile.length && '0' === chFile.charAt(0) && (chFile=chFile.charAt(1))
 }

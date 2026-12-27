@@ -1,4 +1,5 @@
 $('#info').css('pointer-events', 'none');
+$('a').first().hide();
 
 function hapus0() {
 	2 === chFile.length && '0' === chFile.charAt(0) && (chFile=chFile.charAt(1))
@@ -35,7 +36,7 @@ function komentarLama() {
 
 function komentarBaru() {
 	switch (dl2xFtl) {
-		case 'apkomik':			dl2xUser	= 'komikav-com';
+		case 'apkomik':				dl2xUser	= 'komikav-com';
 		break; case 'kiryuu':		dl2xUser	= 'kiryuu-id';
 		break; case 'komikcast':	dl2xUser	= 'komikcast02-com-2';
 									dl2xJudul	= dl2xJudul.split(' ')[0]

@@ -1,5 +1,6 @@
 $('#info').css('pointer-events', 'none');
 $('a').first().hide();
+if ($('a[href*="qbohin"]').length) $('a[href*="qbohin"]').attr('href', 'https://tako.id/jurig');
 
 function hapus0() {
 	2 === chFile.length && '0' === chFile.charAt(0) && (chFile=chFile.charAt(1))
